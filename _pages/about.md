@@ -33,19 +33,21 @@ My research interests focus on AI-driven computational structural biology, inclu
 
 
 # 🎓 Mentoring
-<div><strong>Visiting PhD Students</strong></div>
+<div><strong>Students under my OF-YIRG grant</strong></div>
 <ul>
-  <li><strong>Xin Xiao</strong>, Chongqing University, China. Visiting at NUS under my OF-YIRG project (2026.05–present).</li>
-  <li><strong>Qihang Zhen</strong>, Zhejiang University of Technology, China. Visiting at NUS under my OF-YIRG project (2026.02–present).</li>
+  <li><strong>Hongfu Lou</strong>, Undergraduate student, School of Physics, Huazhong University of Science and Technology (2026.06–present).</li>
+  <li><strong>Xin Xiao</strong>, Chongqing University, China. Visiting PhD student at National University of Singapore (2026.05–present).</li>
+  <li><strong>Qihang Zhen</strong>, Zhejiang University of Technology, China. Visiting Master's student at National University of Singapore (2026.02–present).</li>
 </ul>
 
-<div><strong>Undergraduate Students</strong></div>
+<div><strong>Undergraduate and Master's Students</strong></div>
 <ul>
-  <li><strong>Hongfu Lou</strong>, School of Physics, Huazhong University of Science and Technology (2026.06–present).</li>
-  <li><strong>Puhuan Zhu</strong>, Faculty of Science, National University of Singapore (2025.10–present).</li>
-  <li><strong>Roger Lim Bo Zu</strong>, School of Computing, National University of Singapore (2025.10–present).</li>
-  <li><strong>Hungyu Chen</strong>, School of Computing, National University of Singapore (2024.04–2025.06).</li>
-  <li><strong>Edison Siow Xiong</strong>, School of Computing, National University of Singapore (2024.03–2025.06).</li>
+  <li><strong>Yiming Zhao</strong>, Master's student, Faculty of Science, National University of Singapore (2025.10–present).</li>
+  <li><strong>Jiarui Hu</strong>, Master's student, Faculty of Science, National University of Singapore (2025.10–present).</li>
+  <li><strong>Koh Zhi Wei Mervyn</strong>, Master's student, Faculty of Science, National University of Singapore (2025.10–present).</li>
+  <li><strong>Puhuan Zhu</strong>, Master's student, Faculty of Science, National University of Singapore (2025.10–present).</li>
+  <li><strong>Roger Lim Bo Zu</strong>, Master's student, School of Computing, National University of Singapore (2025.10–present).</li>
+  <li><strong>Hungyu Chen</strong>, Master's student, School of Computing, National University of Singapore (2024.04–2025.06).</li>
 </ul>
 
 
