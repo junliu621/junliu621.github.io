@@ -45,9 +45,9 @@ My research interests focus on AI-driven computational structural biology, inclu
   <li><strong>Yiming Zhao</strong>, Master's Student, Faculty of Science, National University of Singapore (2025.10–present).</li>
   <li><strong>Jiarui Hu</strong>, Master's Student, Faculty of Science, National University of Singapore (2025.10–present).</li>
   <li><strong>Koh Zhi Wei Mervyn</strong>, Master's Student, Faculty of Science, National University of Singapore (2025.10–present).</li>
-  <li><strong>Puhuan Zhu</strong>, Master's Student, Faculty of Science, National University of Singapore (2025.10–present).</li>
-  <li><strong>Roger Lim Bo Zu</strong>, Master's Student, School of Computing, National University of Singapore (2025.10–present).</li>
-  <li><strong>Hungyu Chen</strong>, Master's Student, School of Computing, National University of Singapore (2024.04–2025.06).</li>
+  <li><strong>Puhuan Zhu</strong>, Undergraduate Student, Faculty of Science, National University of Singapore (2025.10–present).</li>
+  <li><strong>Roger Lim Bo Zu</strong>, Undergraduate Student, School of Computing, National University of Singapore (2025.10–present).</li>
+  <li><strong>Hungyu Chen</strong>, Undergraduate Student, School of Computing, National University of Singapore (2024.04–2025.06).</li>
 </ul>
 
 
