@@ -1,4 +1,4 @@
----
+<img width="432" height="19" alt="image" src="https://github.com/user-attachments/assets/543900b6-99ef-47e4-96e8-77c1276dfc38" />---
 permalink: /
 title: ""
 excerpt: ""
@@ -22,6 +22,7 @@ Hi, I’m Jun Liu (刘俊). I am currently a Postdoctoral Research Scientist at 
 My research interests focus on AI-driven computational structural biology, including protein structure prediction and model quality assessment, protein–protein interaction modeling, and therapeutic antibody design and engineering.
 
 # 🔥 News
+- *2026.12.04*: &nbsp;🎉 <a href='https://doi.org/10.1016/j.sbi.2026.103444'>Our review on integrating artificial intelligence and physics for protein structure, dynamics, and function has been published in Current Opinion in Structural Biology</a>.
 - *2026.06.27*: Invited to present a talk titled **Protein–Protein Interaction Modeling with Paired Protein Language Model** at the **4th National Academic Conference on Biomolecular Structure Prediction and Simulation** in Qingdao, China.
 - *2026.03.10*: &nbsp;🎉 <a href='https://news.nus.edu.sg/ai-reads-protein-pairs/'>Our work on protein-protein interaction modeling has been published in Nature Communications</a>.
 - *2025.09.05*: Invited to give a talk at the <a href='https://csi.nus.edu.sg/event/csi-research-meeting-5-sep-2025/'>CSI Research Meeting</a>, National University of Singapore (NUS).
@@ -57,9 +58,13 @@ My research interests focus on AI-driven computational structural biology, inclu
 
 † indicates equal contribution, * indicates the corresponding author.
 
+- **Jun Liu**, Yang Zhang\*.
+  Integrating artificial intelligence and physics for protein structure, dynamics, and function. 
+  ***Current Opinion in Structural Biology***, 102: 103444, 2027. <a href='https://doi.org/10.1016/j.sbi.2026.103444'>[Paper]</a>
+  
 - **Jun Liu**, Hungyu Chen, Yang Zhang\*.
   A paired sequence language model for protein-protein interaction modeling. 
-  ***Nature Communications***, <a href='https://doi.org/10.1038/s41467-026-70457-5'>https://doi.org/10.1038/s41467-026-70457-5</a>, 2026. <a href='https://zhanggroup.org/PPLM'>[Server]</a> <a href='https://github.com/junliu621/PPLM'>[Source code]</a>
+  ***Nature Communications***, 17(1): 3733, 2026. <a href='https://doi.org/10.1038/s41467-026-70457-5'>[Paper]</a> <a href='https://zhanggroup.org/PPLM'>[Server]</a> <a href='https://github.com/junliu621/PPLM'>[Source code]</a>
 
 - **Jun Liu**, Guangxing He, Kailong Zhao, Xiaogen Zhou, Guijun Zhang\*.
   De novo protein structure prediction by model quality assessment dynamic feedback mechanism using deep learning.
