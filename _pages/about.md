@@ -22,7 +22,7 @@ Hi, I’m Jun Liu (刘俊). I am currently a Postdoctoral Research Scientist at 
 My research interests focus on AI-driven computational structural biology, including protein structure prediction and model quality assessment, protein–protein interaction modeling, and therapeutic antibody design and engineering.
 
 # 🔥 News
-- *2026.12.04*: &nbsp;🎉 <a href='https://doi.org/10.1016/j.sbi.2026.103444'>Our review on integrating artificial intelligence and physics for protein structure, dynamics, and function has been published in Current Opinion in Structural Biology</a>.
+- *2026.12.04*: &nbsp;🎉 Our review on <a href='https://doi.org/10.1016/j.sbi.2026.103444'>integrating artificial intelligence and physics for protein structure, dynamics, and function</a> has been published in Current Opinion in Structural Biology.
 - *2026.06.27*: Invited to present a talk titled **Protein–Protein Interaction Modeling with Paired Protein Language Model** at the **4th National Academic Conference on Biomolecular Structure Prediction and Simulation** in Qingdao, China.
 - *2026.03.10*: &nbsp;🎉 <a href='https://news.nus.edu.sg/ai-reads-protein-pairs/'>Our work on protein-protein interaction modeling has been published in Nature Communications</a>.
 - *2025.09.05*: Invited to give a talk at the <a href='https://csi.nus.edu.sg/event/csi-research-meeting-5-sep-2025/'>CSI Research Meeting</a>, National University of Singapore (NUS).
